@@ -41,7 +41,7 @@ dependencies {
 
 # External dependencies
 
-A public key is required to generate a token.
+For generation token it is necessary to set the public key.
 
 ```kotlin
 val publicKey: String = "-----BEGIN PUBLIC KEY-----****-----END PUBLIC KEY-----"
