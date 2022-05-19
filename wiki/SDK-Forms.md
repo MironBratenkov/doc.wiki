@@ -18,6 +18,12 @@ dependency of the added library.
 dependencies {
   // dependency is mandatory to add
   implementation(group = "", name = "sdk_forms-release", ext = "aar")
+
+  implementation("androidx.cardview:cardview:1.0.0")
+  implementation("com.github.devnied.emvnfccard:library:3.0.1")
+  implementation("com.caverock:androidsvg-aar:1.4")
+  implementation("io.card:android-sdk:5.5.1")
+  implementation("com.google.android.gms:play-services-wallet:18.0.0")
 }
 ```
 
@@ -36,6 +42,11 @@ dependencies {
 dependencies {
   // dependency is mandatory to add
   implementation(group = "", name = "sdk_forms-release", ext = "aar")
+  implementation("androidx.cardview:cardview:1.0.0")
+  implementation("com.github.devnied.emvnfccard:library:3.0.1")
+  implementation("com.caverock:androidsvg-aar:1.4")
+  implementation("io.card:android-sdk:5.5.1")
+  implementation("com.google.android.gms:play-services-wallet:18.0.0")
 }
 ```
 

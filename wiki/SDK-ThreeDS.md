@@ -13,16 +13,20 @@ In SDK versions <= 2.5.5 add the `sdk_listeners_android.jar` file to the `libs` 
 ```kotlin
     allprojects {
     repositories {
-        // ...
-        flatDir {
-            dirs("libs")
-        }
+       // ...
+       flatDir {
+          dirs("libs")
+       }
     }
 }
 
 dependencies {
-    // dependency for connecting the confirmation functionality via 3DS
-    implementation(group = "", name = "sdk_threeds-release", ext = "aar")
+   // dependency for connecting the confirmation functionality via 3DS
+   implementation(group = "", name = "sdk_threeds-release", ext = "aar")
+   implementation("com.google.code.gson:gson:2.8.5")
+   implementation("com.squareup.okhttp3:okhttp:3.11.0")
+   implementation("com.google.android.gms:play-services-ads:17.2.1")
+   implementation("com.google.android.gms:play-services-location:16.0.0")
 }
 ```
 
@@ -31,16 +35,20 @@ dependencies {
 ```groovy
     allprojects {
     repositories {
-        // ...
-        flatDir {
-            dirs 'libs'
-        }
+       // ...
+       flatDir {
+          dirs 'libs'
+       }
     }
 }
 
 dependencies {
-    // dependency for connecting the confirmation functionality via 3DS
-    implementation(group = "", name = "sdk_threeds-release", ext = "aar")
+   // dependency for connecting the confirmation functionality via 3DS
+   implementation(group = "", name = "sdk_threeds-release", ext = "aar")
+   implementation("com.google.code.gson:gson:2.8.5")
+   implementation("com.squareup.okhttp3:okhttp:3.11.0")
+   implementation("com.google.android.gms:play-services-ads:17.2.1")
+   implementation("com.google.android.gms:play-services-location:16.0.0")
 }
 ```
 

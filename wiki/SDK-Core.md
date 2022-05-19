@@ -44,21 +44,35 @@ dependencies {
 For generation token it is necessary to set the public key.
 
 ```kotlin
-val publicKey: String = "-----BEGIN PUBLIC KEY-----****-----END PUBLIC KEY-----"
+val publicKey: String =
+    "-----BEGIN PUBLIC KEY-----MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoIITqh9xlGx4tWA+aucb0V0YuFC9aXzJb0epdioSkq3qzNdRSZIxe/dHqcbMN2SyhzvN6MRVl3xyjGAV+lwk8poD4BRW3VwPUkT8xG/P/YLzi5N8lY6ILlfw6WCtRPK5bKGGnERcX5dqL60LhOPRDSYT5NHbbp/J2eFWyLigdU9Sq7jvz9ixOLh6xD7pgNgHtnOJ3Cw0Gqy03r3+m3+CBZwrzcp7ZFs41bit7/t1nIqgx78BCTPugap88Gs+8ZjdfDvuDM+/3EwwK0UVTj0SQOv0E5KcEHENL9QQg3ujmEi+zAavulPqXH5907q21lwQeemzkTJH4o2RCCVeYO+YrQIDAQAB-----END PUBLIC KEY-----"
 ```
 
 # Token generation method
 
 ```kotlin
-val context: Context = //context for getting string resources
+val context: Context = //android context for getting string resources
 val sdkCore: SDKCore = SDKCore(context)
-val cardParams: CardParams = //a new card information
-val timeStamp: Long = //the timestamp used in the generated token
-val tokenResult = sdkCore.generationWithCard(cardParams, timeStamp)
+
+val cardParams: CardParams = CardParams(
+    mdOrder = "mdOrder",
+    pan = "5536913776755304",
+    cvc = "123",
+    expiryMMYY = "12/22",
+    cardHolder = "Korotkov Alex",
+    pubKey = "publicKey"
+)
+val tokenResult = sdkCore.generationWithCard(cardParams)
 
 
-val bindingParams: BindingParams = //information about the linked card
-val tokenResult = sdkCore.generateWithBinding(bindingParams, timeStamp)
+val bindingParams: BindingParams = BindingParams(
+    mdOrder = "mdOrder",
+    bindingID = "das",
+    cvc = "123",
+    pubKey = "publicKey"
+)
+
+val tokenResult = sdkCore.generateWithBinding(bindingParams)
 
 ```
 
