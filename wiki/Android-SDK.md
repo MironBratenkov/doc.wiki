@@ -2,7 +2,8 @@
 
 ## Project modules diagram
 
-![payment_sdk_modules_EN](image_android/payment_sdk_modules_EN.png)
+![payment_sdk_modules_EN](https://github.com/MironBratenkov/doc/images_android/payment_sdk_modules_EN.png)
+
 
 ## SDK Core
 
