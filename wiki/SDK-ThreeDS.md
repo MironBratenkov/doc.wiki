@@ -203,4 +203,4 @@ server application interaction process
 
 Example of a confirmation code input screen:
 
-![threeds_challenge_flow](image_android/threeds_challenge_flow.png)
+![threeds_challenge_flow](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/threeds_challenge_flow.png)

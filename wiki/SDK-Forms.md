@@ -311,21 +311,21 @@ GooglePayUtils.possiblyShowGooglePayButton(
 On this screen, the user can make a payment by entering the card details. When paying, the user has
 an opportunity to save the card for future payments.
 
-![new_card](image_android/new_card.png)
+![new_card](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/new_card.png)
 
 ### Saved card selection screen
 
 On this screen, the user can make a payment by selecting one of the saved cards or specify the
 details of a new card.
 
-![saved_cards_list](image_android/saved_cards_list.png)
+![saved_cards_list](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/saved_cards_list.png)
 
 ### Saved card payment screen
 
 On this screen, the user confirms the payment with the saved card. Depending on the settings,
 entering the card secret code may be mandatory or optional.
 
-![selected_card](image_android/selected_card.png)
+![selected_card](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/selected_card.png)
 
 ## Configuration description
 
@@ -366,7 +366,7 @@ val paymentConfig = PaymentConfigBuilder(order)
     .build()
 ```
 
-![new_card_dark_theme](image_android/new_card_dark_theme.png)
+![new_card_dark_theme](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/new_card_dark_theme.png)
 
 ### Card reading via NFC
 
@@ -385,12 +385,12 @@ val paymentConfig = PaymentConfigBuilder(order)
     .build()
 ```
 
-![nfc_available](image_android/nfc_available.png)
+![nfc_available](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/nfc_available.png)
 
 If NFC is disabled on your device, tapping the NFC icon displays a dialog with a prompt to turn on
 NFC with an option to go directly to the phone settings.
 
-![nfc_disabled_on_device](image_android/nfc_disabled_on_device.png)
+![nfc_disabled_on_device](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/nfc_disabled_on_device.png)
 
 ### Reading card details via camera
 
@@ -683,9 +683,9 @@ or "Example java_ui (with GUI)".
 
 After enabling the option, the "Pencil" icon will appear on the screen for creating a cryptogram.
 
-![edited_card_list](image_android/edited_card_list.png)
+![edited_card_list](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/edited_card_list.png)
 
-![dropped_card_list](image_android/dropped_card_list.png)
+![dropped_card_list](https://github.com/MironBratenkov/doc/blob/main/images_android/images_android/dropped_card_list.png)
 
 # Example Java_ui (with GUI)
 
