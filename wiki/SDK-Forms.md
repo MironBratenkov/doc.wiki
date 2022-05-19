@@ -1,4 +1,45 @@
-### SDK configuration
+## Connecting to a Gradle project by adding .aar library files
+
+You must add the `sdk_forms-release.aar` library file to the `libs` folder, then specify the
+dependency of the added library.
+
+### build.gradle.kts
+
+```kotlin
+    allprojects {
+  repositories {
+    // ...
+    flatDir {
+      dirs("libs")
+    }
+  }
+}
+
+dependencies {
+  // dependency is mandatory to add
+  implementation(group = "", name = "sdk_forms-release", ext = "aar")
+}
+```
+
+### build.gradle
+
+```groovy
+    allprojects {
+  repositories {
+    // ...
+    flatDir {
+      dirs 'libs'
+    }
+  }
+}
+
+dependencies {
+  // dependency is mandatory to add
+  implementation(group = "", name = "sdk_forms-release", ext = "aar")
+}
+```
+
+## SDK configuration
 
 For initialization it is necessary to set the source of receiving the key. This can be done using
 the build method.

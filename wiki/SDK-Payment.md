@@ -1,6 +1,67 @@
-# Example of a full payment cycle via SDK
+## Connecting to a Gradle project by adding .aar library files
 
-## The start payment process
+You must add the `sdk_payment-release.aar` library file to the `libs` folder, then specify the
+dependency of the added library.
+
+### build.gradle.kts
+
+```kotlin
+    allprojects {
+    repositories {
+        // ...
+        flatDir {
+            dirs("libs")
+        }
+    }
+}
+
+dependencies {
+    // dependency is mandatory to add
+    implementation(group = "", name = "sdk_payment-release", ext = "aar")
+}
+```
+
+### build.gradle
+
+```groovy
+    allprojects {
+    repositories {
+        // ...
+        flatDir {
+            dirs 'libs'
+        }
+    }
+}
+
+dependencies {
+    // dependency is mandatory to add
+    implementation(group = "", name = "sdk_payment-release", ext = "aar")
+}
+```
+
+## sdk configuration
+
+For initialization it is necessary to set the source of receiving the key. This can be done using
+the build method.
+`.keyProvider()`. If necessary, you can override the card type information using
+the `.cardInfoProvider()` method. Can use ready-made solutions RemoteKeyProvider,
+RemoteCardInfoProvider. You can also use your provider that implements the KeyProvider or
+CardInfoProvider interfaces, respectively.
+
+```kotlin
+SDKForms.init(
+    SDKConfigBuilder()
+        .keyProvider(
+            RemoteKeyProvider("https://securepayments.bank.ru/payment/se/keys.do")
+        )
+        .cardInfoProvider(
+            RemoteCardInfoProvider(
+                url = "https://mrbin.io/bins/display",
+                urlBin = "https://mrbin.io/bins/"
+            )
+        ).build()
+)
+```
 
 The start of the payment process and the receipt of the result is carried out through
 the `SDK Payment` class, which is included in the` sdk_payment` module.
@@ -8,7 +69,10 @@ the `SDK Payment` class, which is included in the` sdk_payment` module.
 ```kotlin
 val dsRoot = "MII2HI58HN4KY89..." //your root-certificate in base64 format
 val paymentConfig =
-    SDKPaymentConfig(baseURL = "https://web.rbsdev.com/multigatepayment-release/rest")
+    SDKPaymentConfig(
+        baseURL = "https://web.rbsdev.com/multigatepayment-release/rest",
+        dsRoot = dsRoot
+    )
 SDKPayment.init(paymentConfig)
 // A link to an activity or a fragment is required. Order number is required. 
 SDKPayment.checkout(activity = this, mdOrder = "eecbbe96-973e-422e-a220-e9fa8d6cb124")

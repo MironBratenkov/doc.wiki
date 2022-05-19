@@ -1,3 +1,52 @@
+# Connecting to a Gradle project by adding .aar library files
+
+You must add the `sdk_core-release.aar` library file to the `libs` folder, then specify the
+dependency of the added library.
+
+### build.gradle.kts
+
+```kotlin
+    allprojects {
+    repositories {
+        // ...
+        flatDir {
+            dirs("libs")
+        }
+    }
+}
+
+dependencies {
+    // dependency is mandatory to add
+    implementation(group = "", name = "sdk_core-release", ext = "aar")
+}
+```
+
+### build.gradle
+
+```groovy
+    allprojects {
+    repositories {
+        // ...
+        flatDir {
+            dirs 'libs'
+        }
+    }
+}
+
+dependencies {
+    // dependency is mandatory to add
+    implementation(group: '', name: 'sdk_core-release', ext: 'aar')
+}
+```
+
+# External dependencies
+
+A public key is required to generate a token.
+
+```kotlin
+val publicKey: String = "-----BEGIN PUBLIC KEY-----****-----END PUBLIC KEY-----"
+```
+
 # Token generation method
 
 ```kotlin
