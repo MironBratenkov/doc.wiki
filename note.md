@@ -3,17 +3,17 @@
 > Description
 
 ### Upgrade Steps
-* --
+--
 
 ### Breaking Changes
-* -- 
+-- 
 
 ### New Features
-* --
+--
 
 ### Bug Fixes
 * 
 * 
 
 ### Performance Improvements
-* --
+--
