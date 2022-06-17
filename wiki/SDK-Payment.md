@@ -1,3 +1,19 @@
+## Connecting to a Gradle project by adding maven implementation
+
+You must specify the dependency of the added library.
+
+### build.gradle.kts
+
+```kotlin
+
+val sdk_versions = 0.0.6
+
+dependencies {
+    // dependency is mandatory to add
+    implementation("net.payrdr.mobile:sdk-payment:$sdk_versions")
+}
+```
+
 ## Connecting to a Gradle project by adding .aar library files
 
 You must add the `sdk_payment-release.aar` library file to the `libs` folder, then specify the
