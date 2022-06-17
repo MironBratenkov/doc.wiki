@@ -1,5 +1,21 @@
 # Example of payment with 3DS
 
+## Connecting to a Gradle project by adding maven implementation
+
+You must specify the dependency of the added library.
+
+### build.gradle.kts
+
+```kotlin
+
+val sdk_versions = 0.0.6
+
+dependencies { 
+    // dependency is mandatory to add
+    implementation("net.payrdr.mobile:sdk-threeds:$sdk_versions")
+}
+```
+
 ## Connecting the 3DS2 library
 
 You need to add the `sdk_threeds-release.aar` library file to the `libs` folder, then specify the
