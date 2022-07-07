@@ -18,5 +18,7 @@ SDKPayment.init(paymentConfig, use3ds2sdk = false)
 
 By default the second version of the ThreeDS is used.(use3ds2sdk = true)
 
+And mdOrder should contain returnUrl and no other parameters with Url, like failUrl.
+
 A new SDKNotConfigureException(is SDKException) has been added. 
 It is thrown when Merchant is not configured to be used without 3DS2SDK
